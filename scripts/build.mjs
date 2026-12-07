@@ -86,6 +86,13 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith('.html')).sort
   <meta name="referrer" content="no-referrer">
   <title>${esc(meta.title)}</title>
   <meta name="description" content="${esc(meta.description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${esc(meta.title)}">
+  <meta property="og:description" content="${esc(meta.description)}">
+  <meta property="og:image" content="https://raw.githubusercontent.com/reihooneh/ringtrue/main/docs/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/site.css">
   <script type="module" src="assets/js/${meta.script}"></script>
